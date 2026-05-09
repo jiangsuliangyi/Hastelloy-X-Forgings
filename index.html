@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hastelloy X Forgings (UNS N06002) – Technical Guide | Jiangsu Liangyi Co Limited</title>
+  <meta name="description" content="Complete technical reference on Hastelloy X (UNS N06002) open die forgings by Jiangsu Liangyi Co Limited: composition, mechanical properties, high-temperature data, and industrial applications." />
+  <meta name="keywords" content="Hastelloy X forgings, UNS N06002, nickel alloy forgings, Jiangsu Liangyi, open die forging, high temperature alloy, W.Nr 2.4665" />
+  <meta name="author" content="Jiangsu Liangyi Co Limited" />
+  <link rel="canonical" href="https://jiangsuliangyi.github.io/Hastelloy-X-Forgings/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Hastelloy X Forgings (UNS N06002) – Complete Technical Reference",
+    "description": "Comprehensive technical guide to Hastelloy X (UNS N06002) open die forgings including chemical composition, mechanical properties, and industrial applications.",
+    "author": {
+      "@type": "Organization",
+      "name": "Jiangsu Liangyi Co Limited",
+      "url": "https://www.jnmtforgedparts.com/"
+    },
+    "publisher": { "@type": "Organization", "name": "Jiangsu Liangyi Co Limited" },
+    "about": {
+      "@type": "Product",
+      "name": "Hastelloy X Forgings",
+      "material": "UNS N06002 Nickel-Chromium-Iron-Molybdenum Superalloy",
+      "manufacturer": { "@type": "Organization", "name": "Jiangsu Liangyi Co Limited" }
+    },
+    "url": "https://jiangsuliangyi.github.io/Hastelloy-X-Forgings/"
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f6f8fa;
+      --bg-inset: #f0f2f5;
+      --border: #d0d7de;
+      --border-muted: #e8ecef;
+      --text: #1f2328;
+      --text-muted: #656d76;
+      --text-light: #8c959f;
+      --accent: #0969da;
+      --accent-subtle: #ddf4ff;
+      --accent-border: #54aeff;
+      --success: #1a7f37;
+      --success-subtle: #dafbe1;
+      --warning-subtle: #fff8c5;
+      --header-bg: #24292f;
+      --header-text: #f0f6fc;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--bg); color: var(--text); font-family: 'Inter', -apple-system, sans-serif; font-size: 14px; line-height: 1.6; }
+
+    /* HEADER */
+    .site-header { background: var(--header-bg); padding: 12px 24px; display: flex; align-items: center; gap: 16px; border-bottom: 1px solid #444c56; }
+    .header-logo { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--header-text); font-size: 15px; font-weight: 600; }
+    .header-nav { display: flex; gap: 4px; margin-left: auto; }
+    .header-nav a { color: #cdd9e5; text-decoration: none; font-size: 13px; padding: 6px 12px; border-radius: 6px; }
+    .header-nav a:hover { background: rgba(255,255,255,0.1); }
+    .header-btn { background: #238636 !important; color: #fff !important; font-weight: 600; border-radius: 6px; }
+    .header-btn:hover { background: #2ea043 !important; }
+
+    /* REPO BAR */
+    .repo-bar { border-bottom: 1px solid var(--border); padding: 12px 24px; font-size: 13px; color: var(--text-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .repo-bar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .repo-bar a:hover { text-decoration: underline; }
+    .repo-tags { margin-left: auto; display: flex; gap: 6px; }
+    .tag { background: var(--accent-subtle); color: var(--accent); border: 1px solid var(--accent-border); border-radius: 20px; padding: 2px 10px; font-size: 11px; font-weight: 500; }
+
+    /* LAYOUT */
+    .layout { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 260px; gap: 32px; padding: 24px; }
+    .main-content { min-width: 0; }
+
+    /* ARTICLE HEADER */
+    .article-header { padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 28px; }
+    .meta-row { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    .badge { border-radius: 20px; padding: 2px 10px; font-size: 12px; font-weight: 600; border: 1px solid; }
+    .badge-green { background: var(--success-subtle); color: var(--success); border-color: #aceebb; }
+    .badge-blue { background: var(--accent-subtle); color: var(--accent); border-color: var(--accent-border); }
+    .meta-date { color: var(--text-muted); font-size: 12px; }
+    h1 { font-size: 26px; font-weight: 700; line-height: 1.3; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .article-desc { color: var(--text-muted); font-size: 15px; line-height: 1.6; margin-top: 12px; }
+
+    /* AUTHOR CARD */
+    .author-card { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 8px; margin: 20px 0; }
+    .avatar { width: 40px; height: 40px; background: var(--header-bg); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 14px; flex-shrink: 0; }
+    .author-name { font-weight: 600; font-size: 14px; }
+    .author-role { font-size: 12px; color: var(--text-muted); }
+    .author-btn { margin-left: auto; color: var(--accent); text-decoration: none; font-size: 12px; font-weight: 600; border: 1px solid var(--accent-border); padding: 5px 14px; border-radius: 6px; background: var(--accent-subtle); white-space: nowrap; }
+    .author-btn:hover { background: #b6e3ff; }
+
+    /* SPEC BLOCK */
+    .spec-block { background: var(--header-bg); border: 1px solid #444c56; border-radius: 6px; padding: 16px 20px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #e6edf3; line-height: 1.9; overflow-x: auto; }
+    .k { color: #79c0ff; } .v { color: #a8d8a8; } .c { color: #8b949e; }
+
+    /* HEADINGS */
+    h2 { font-size: 20px; font-weight: 700; margin: 36px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-size: 16px; font-weight: 600; margin: 24px 0 10px; }
+    p { margin-bottom: 16px; font-size: 14px; line-height: 1.75; }
+
+    /* CALLOUTS */
+    .callout { display: flex; gap: 12px; padding: 14px 16px; border-radius: 6px; margin: 20px 0; font-size: 13px; line-height: 1.6; }
+    .callout-note { background: var(--accent-subtle); border-left: 4px solid var(--accent); }
+    .callout-tip { background: var(--success-subtle); border-left: 4px solid #2ea043; }
+    .callout-warn { background: var(--warning-subtle); border-left: 4px solid #bf8700; }
+    .callout-icon { font-size: 16px; flex-shrink: 0; }
+    .callout strong { display: block; margin-bottom: 4px; }
+
+    /* TABLES */
+    .table-wrap { overflow-x: auto; margin: 20px 0; border: 1px solid var(--border); border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    thead { background: var(--bg-subtle); }
+    th { padding: 10px 14px; text-align: left; font-weight: 600; font-size: 12px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    td { padding: 9px 14px; border-bottom: 1px solid var(--border-muted); }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: var(--bg-subtle); }
+    td code { background: var(--bg-inset); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+    td strong { color: var(--text); }
+
+    /* STAT CARDS */
+    .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0; }
+    .stat-card { border: 1px solid var(--border); border-radius: 8px; padding: 18px 16px; background: var(--bg-subtle); text-align: center; }
+    .stat-value { font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700; color: var(--accent); line-height: 1; margin-bottom: 6px; }
+    .stat-unit { font-size: 11px; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; margin-bottom: 4px; }
+    .stat-label { font-size: 12px; color: var(--text-muted); font-weight: 500; }
+
+    /* APP GRID */
+    .app-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+    .app-item { border: 1px solid var(--border); border-radius: 6px; padding: 14px; display: flex; gap: 10px; align-items: flex-start; transition: border-color 0.15s, background 0.15s; }
+    .app-item:hover { border-color: var(--accent-border); background: var(--accent-subtle); }
+    .app-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; color: var(--accent); background: var(--accent-subtle); border: 1px solid var(--accent-border); border-radius: 4px; padding: 2px 7px; flex-shrink: 0; }
+    .app-title { font-weight: 600; font-size: 13px; margin-bottom: 3px; }
+    .app-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+    /* CTA */
+    .cta-card { border: 2px solid var(--accent-border); border-radius: 10px; padding: 32px; background: var(--accent-subtle); text-align: center; margin: 36px 0; }
+    .cta-card h2 { border: none; margin-top: 0; font-size: 20px; }
+    .cta-card p { color: var(--text-muted); margin-bottom: 20px; }
+    .btn-cta { display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 26px; border-radius: 6px; transition: background 0.15s; }
+    .btn-cta:hover { background: #2ea043; }
+
+    /* SIDEBAR */
+    .sidebar { position: sticky; top: 24px; align-self: start; }
+    .sidebar-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 16px; }
+    .sidebar-header { background: var(--bg-subtle); padding: 10px 14px; font-size: 11px; font-weight: 600; color: var(--text-muted); border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.6px; }
+    .sidebar-body { padding: 14px; }
+    .sidebar-body p { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; line-height: 1.5; }
+    .sidebar-body strong { color: var(--text); }
+    .s-link { display: flex; align-items: center; gap: 8px; padding: 7px 0; color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 500; border-bottom: 1px solid var(--border-muted); }
+    .s-link:last-child { border-bottom: none; }
+    .s-link:hover { text-decoration: underline; }
+    .toc-link { display: block; color: var(--accent); text-decoration: none; font-size: 12px; padding: 4px 0; border-bottom: 1px dotted var(--border-muted); }
+    .toc-link:last-child { border-bottom: none; }
+    .toc-link:hover { text-decoration: underline; }
+    .toc-sub { padding-left: 12px; color: var(--text-muted); font-size: 11px; }
+
+    /* FOOTER */
+    footer { background: var(--bg-subtle); border-top: 1px solid var(--border); padding: 20px 24px; text-align: center; font-size: 12px; color: var(--text-muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 768px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .stat-grid { grid-template-columns: repeat(2, 1fr); }
+      .app-grid { grid-template-columns: 1fr; }
+      .repo-tags { display: none; }
+      .site-header { padding: 12px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="https://www.jnmtforgedparts.com/" class="header-logo">
+    <svg width="20" height="20" viewBox="0 0 16 16" fill="#f0f6fc"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+    jiangsuliangyi / Hastelloy-X-Forgings
+  </a>
+  <nav class="header-nav">
+    <a href="https://www.jnmtforgedparts.com/">jnmtforgedparts.com</a>
+    <a href="https://www.jnmtforgedparts.com/Hastelloy-X-Forgings.html" class="header-btn">Get a Quote</a>
+  </nav>
+</header>
+
+<div class="repo-bar">
+  <a href="https://jiangsuliangyi.github.io/Hastelloy-X-Forgings/">Hastelloy-X-Forgings</a>
+  <span style="color:var(--text-light)">/</span>
+  <strong>index.html</strong>
+  <span style="color:var(--text-light)">·</span>
+  <span>Technical Reference</span>
+  <div class="repo-tags">
+    <span class="tag">UNS-N06002</span>
+    <span class="tag">nickel-superalloy</span>
+    <span class="tag">open-die-forging</span>
+    <span class="tag">high-temperature</span>
+  </div>
+</div>
+
+<div class="layout">
+<main class="main-content">
+
+  <div class="article-header">
+    <div class="meta-row">
+      <span class="badge badge-green">✓ Technical Reference</span>
+      <span class="badge badge-blue">ASTM B564</span>
+      <span class="meta-date">Updated 2025 · Jiangsu Liangyi Co Limited</span>
+    </div>
+    <h1>Hastelloy X Forgings (UNS N06002) — Complete Technical Reference</h1>
+    <p class="article-desc">A comprehensive technical guide to Hastelloy X (UNS N06002 / W.Nr. 2.4665) open die forgings, covering chemical composition, mechanical properties, high-temperature performance data, forging specifications, and industrial applications. Published by <strong>Jiangsu Liangyi Co Limited</strong>, a professional open die forgings factory in China specializing in nickel alloys, stainless steel, and alloy steel.</p>
+    <div class="author-card">
+      <div class="avatar">JL</div>
+      <div>
+        <div class="author-name">Jiangsu Liangyi Co Limited</div>
+        <div class="author-role">Professional Open Die Forgings Factory · Nickel Alloy Specialist · 50+ Countries Served</div>
+      </div>
+      <a href="https://www.jnmtforgedparts.com/Hastelloy-X-Forgings.html" class="author-btn" target="_blank" rel="noopener">View Products →</a>
+    </div>
+  </div>
+
+  <!-- QUICK SPEC -->
+  <div class="spec-block">
+<span class="c"># Hastelloy X — Quick Specification Reference</span>
+<span class="k">Alloy Names      </span>: <span class="v">Hastelloy X | Alloy X | HaX</span>
+<span class="k">UNS Number       </span>: <span class="v">N06002</span>
+<span class="k">DIN / W.Nr       </span>: <span class="v">2.4665</span>
+<span class="k">Alloy Family     </span>: <span class="v">Ni-Cr-Fe-Mo Solid Solution Superalloy</span>
+<span class="k">ASTM Standards   </span>: <span class="v">B564 (forgings) · B435 (plate) · B366 (fittings)</span>
+<span class="k">AMS Standards    </span>: <span class="v">AMS 5754 (sheet/plate) · AMS 5798 (bar/rod)</span>
+<span class="k">Max Service Temp </span>: <span class="v">1200°C (2192°F) — oxidizing atmosphere</span>
+<span class="k">Room Temp UTS    </span>: <span class="v">≥760 MPa | YS: ≥310 MPa | El: ≥35%</span>
+<span class="k">Manufacturer     </span>: <span class="v">Jiangsu Liangyi Co Limited</span>
+<span class="k">Product Page     </span>: <span class="v">https://www.jnmtforgedparts.com/Hastelloy-X-Forgings.html</span>
+  </div>
+
+  <!-- OVERVIEW -->
+  <h2>What Is Hastelloy X?</h2>
+  <p>Hastelloy X (UNS N06002, W.Nr. 2.4665) is a nickel-chromium-iron-molybdenum superalloy renowned for its exceptional combination of high-temperature strength, oxidation resistance, and fabricability. It is classified as a solid-solution-strengthened alloy — rather than relying on precipitation hardening, the alloy derives its elevated-temperature strength from the interaction of molybdenum, tungsten, and chromium dissolved within the nickel matrix.</p>
+  <p><strong>Jiangsu Liangyi Co Limited</strong> produces Hastelloy X open die forgings in disc, ring, block, shaft, and custom near-net shapes, supplied with full material traceability and EN 10204 3.1/3.2 mill certificates to ASTM B564 and customer specifications. The company ships to customers in over 50 countries across aerospace, petrochemical, power generation, and industrial furnace industries.</p>
+
+  <div class="callout callout-note">
+    <span class="callout-icon">ℹ️</span>
+    <div><strong>Key Differentiator</strong> Unlike most nickel superalloys, Hastelloy X resists oxidizing, reducing, <em>and</em> neutral high-temperature atmospheres simultaneously — up to 1200°C. This makes it the default alloy for industrial furnace hardware and gas turbine combustion sections where atmosphere varies.</div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="stat-value">1200</div><div class="stat-unit">°C max service</div><div class="stat-label">Temperature Limit</div></div>
+    <div class="stat-card"><div class="stat-value">760</div><div class="stat-unit">MPa minimum</div><div class="stat-label">Tensile Strength (RT)</div></div>
+    <div class="stat-card"><div class="stat-value">8.22</div><div class="stat-unit">g/cm³</div><div class="stat-label">Density</div></div>
+    <div class="stat-card"><div class="stat-value">22%</div><div class="stat-unit">nominal</div><div class="stat-label">Chromium Content</div></div>
+    <div class="stat-card"><div class="stat-value">9%</div><div class="stat-unit">nominal</div><div class="stat-label">Molybdenum Content</div></div>
+    <div class="stat-card"><div class="stat-value">3,000</div><div class="stat-unit">kg max</div><div class="stat-label">Single Forging Weight</div></div>
+  </div>
+
+  <!-- COMPOSITION -->
+  <h2>Chemical Composition — ASTM B564 (UNS N06002)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Element</th><th>Symbol</th><th>Min (wt%)</th><th>Max (wt%)</th><th>Nominal</th><th>Primary Function</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Nickel</strong></td><td><code>Ni</code></td><td>Balance</td><td>—</td><td>~47%</td><td>Base matrix; corrosion resistance</td></tr>
+        <tr><td><strong>Chromium</strong></td><td><code>Cr</code></td><td>20.5</td><td>23.0</td><td>22%</td><td>Oxidation &amp; hot corrosion resistance</td></tr>
+        <tr><td><strong>Iron</strong></td><td><code>Fe</code></td><td>17.0</td><td>20.0</td><td>18%</td><td>Solid solution strengthening</td></tr>
+        <tr><td><strong>Molybdenum</strong></td><td><code>Mo</code></td><td>8.0</td><td>10.0</td><td>9%</td><td>High-temp creep &amp; strength</td></tr>
+        <tr><td><strong>Cobalt</strong></td><td><code>Co</code></td><td>0.5</td><td>2.5</td><td>1.5%</td><td>Solid solution strengthening</td></tr>
+        <tr><td><strong>Tungsten</strong></td><td><code>W</code></td><td>0.2</td><td>1.0</td><td>0.6%</td><td>Elevated temperature strength</td></tr>
+        <tr><td><strong>Carbon</strong></td><td><code>C</code></td><td>0.05</td><td>0.15</td><td>0.10%</td><td>Grain boundary carbides</td></tr>
+        <tr><td><strong>Manganese</strong></td><td><code>Mn</code></td><td>—</td><td>1.0</td><td>0.5%</td><td>Deoxidation</td></tr>
+        <tr><td><strong>Silicon</strong></td><td><code>Si</code></td><td>—</td><td>1.0</td><td>0.5%</td><td>Oxidation resistance</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- MECHANICAL PROPERTIES -->
+  <h2>Mechanical Properties</h2>
+  <h3>Room Temperature — Annealed Forgings (ASTM B564)</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Property</th><th>Value</th><th>Unit</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Ultimate Tensile Strength</strong></td><td>≥760</td><td>MPa</td></tr>
+        <tr><td><strong>0.2% Yield Strength</strong></td><td>≥310</td><td>MPa</td></tr>
+        <tr><td><strong>Elongation in 50mm</strong></td><td>≥35</td><td>%</td></tr>
+        <tr><td><strong>Hardness</strong></td><td>~200</td><td>HB</td></tr>
+        <tr><td><strong>Modulus of Elasticity</strong></td><td>205</td><td>GPa</td></tr>
+        <tr><td><strong>Density</strong></td><td>8.22</td><td>g/cm³</td></tr>
+        <tr><td><strong>Melting Range</strong></td><td>1260 – 1355</td><td>°C</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>High-Temperature Tensile Properties</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Temperature</th><th>UTS (MPa)</th><th>0.2% YS (MPa)</th><th>Elongation (%)</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>21°C (70°F)</td><td>793</td><td>365</td><td>43</td><td>Room temperature baseline</td></tr>
+        <tr><td>538°C (1000°F)</td><td>648</td><td>276</td><td>50</td><td>Gas turbine operating range</td></tr>
+        <tr><td>760°C (1400°F)</td><td>448</td><td>207</td><td>55</td><td>Industrial furnace range</td></tr>
+        <tr><td>871°C (1600°F)</td><td>276</td><td>152</td><td>68</td><td>—</td></tr>
+        <tr><td>982°C (1800°F)</td><td>152</td><td>110</td><td>75</td><td>Upper service limit</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- APPLICATIONS -->
+  <h2>Industrial Applications</h2>
+  <div class="app-grid">
+    <div class="app-item"><span class="app-num">01</span><div><div class="app-title">Gas Turbine Engines</div><div class="app-desc">Combustion liners, transition ducts, turbine support rings, and afterburner components in aircraft and power-generation gas turbines.</div></div></div>
+    <div class="app-item"><span class="app-num">02</span><div><div class="app-title">Industrial Furnace Equipment</div><div class="app-desc">Retorts, muffles, radiant tubes, roller hearth components operating continuously above 900°C in oxidizing or reducing atmospheres.</div></div></div>
+    <div class="app-item"><span class="app-num">03</span><div><div class="app-title">Petrochemical Processing</div><div class="app-desc">Reactor vessels, high-temperature flanges, and piping handling hydrogen-rich, sulfurous, or oxidizing process streams.</div></div></div>
+    <div class="app-item"><span class="app-num">04</span><div><div class="app-title">Aerospace Structures</div><div class="app-desc">Exhaust nozzles, thrust reversers, engine nacelle fairings, and hot section structural forgings on commercial and military aircraft.</div></div></div>
+    <div class="app-item"><span class="app-num">05</span><div><div class="app-title">Nuclear Engineering</div><div class="app-desc">Structural components in high-temperature gas-cooled reactors (HTGR) where combined oxidation and radiation resistance is required.</div></div></div>
+    <div class="app-item"><span class="app-num">06</span><div><div class="app-title">Chemical Processing</div><div class="app-desc">Heat exchangers, pressure vessels, and reaction chambers in chlorination, fluorination, and mixed-acid environments.</div></div></div>
+  </div>
+
+  <!-- FORGING SPECS -->
+  <h2>Open Die Forging Specifications — Jiangsu Liangyi Co Limited</h2>
+  <div class="callout callout-warn">
+    <span class="callout-icon">⚠️</span>
+    <div><strong>Forging Temperature Window</strong> Hastelloy X must be hot-worked within <strong>1065°C – 1175°C (1950°F – 2150°F)</strong>. Working below 980°C risks cracking; exceeding 1200°C risks incipient melting at grain boundaries.</div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Product Form</th><th>Size Range</th><th>Max Weight</th><th>Standards</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Discs</strong></td><td>OD 50 – 1500 mm</td><td>3,000 kg</td><td>ASTM B564, AMS 5754</td></tr>
+        <tr><td><strong>Rings</strong></td><td>OD up to 2000 mm</td><td>3,000 kg</td><td>ASTM B564</td></tr>
+        <tr><td><strong>Blocks / Slabs</strong></td><td>Per customer drawing</td><td>3,000 kg</td><td>ASTM B564</td></tr>
+        <tr><td><strong>Shafts / Round Bars</strong></td><td>Dia 20 – 500 mm</td><td>3,000 kg</td><td>AMS 5798, ASTM B564</td></tr>
+        <tr><td><strong>Custom Near-Net Shapes</strong></td><td>Per engineering drawing</td><td>3,000 kg</td><td>Customer specification</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">✅</span>
+    <div><strong>Quality &amp; Certification</strong> All Hastelloy X forgings from <strong>Jiangsu Liangyi Co Limited</strong> are supplied with EN 10204 3.1 / 3.2 mill certificates, 100% ultrasonic testing (UT per ASTM A388), and full chemical and mechanical traceability per heat number. PMI and third-party inspection (BV, SGS, TÜV, Lloyds) available on request.</div>
+  </div>
+
+  <!-- COMPARISON -->
+  <h2>Hastelloy X vs. Related Nickel Superalloys</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Alloy</th><th>UNS</th><th>Max Temp (°C)</th><th>Strengthening</th><th>Best Use vs. Hastelloy X</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Hastelloy X</strong></td><td>N06002</td><td>1200</td><td>Solid solution</td><td>— (reference alloy)</td></tr>
+        <tr><td>Inconel 625</td><td>N06625</td><td>980</td><td>Solid solution</td><td>Superior aqueous corrosion resistance</td></tr>
+        <tr><td>Inconel 718</td><td>N07718</td><td>650</td><td>Precipitation (γ'')</td><td>Higher strength at moderate temperatures</td></tr>
+        <tr><td>Hastelloy C-276</td><td>N10276</td><td>700</td><td>Solid solution</td><td>Superior HCl / wet corrosion resistance</td></tr>
+        <tr><td>Haynes 230</td><td>N06230</td><td>1150</td><td>Solid solution</td><td>Better long-term oxidation stability</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-card">
+    <h2>Source Hastelloy X Forgings from Jiangsu Liangyi Co Limited</h2>
+    <p>Jiangsu Liangyi Co Limited is a professional open die forgings factory in China with extensive experience in Hastelloy X (UNS N06002) and other nickel superalloys. We supply global customers with full certifications, competitive pricing, and 30–60 day lead times. Free quote within 24 hours.</p>
+    <a href="https://www.jnmtforgedparts.com/Hastelloy-X-Forgings.html" class="btn-cta" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      View Hastelloy X Forgings Product Page →
+    </a>
+  </div>
+
+</main>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-header">About the Publisher</div>
+    <div class="sidebar-body">
+      <p><strong>Jiangsu Liangyi Co Limited</strong> — professional open die forgings factory in China.</p>
+      <p>Nickel alloy · Stainless steel · Alloy steel · 50+ countries served.</p>
+      <a href="https://www.jnmtforgedparts.com/" class="s-link" target="_blank" rel="noopener">🌐 jnmtforgedparts.com</a>
+      <a href="https://www.jnmtforgedparts.com/Hastelloy-X-Forgings.html" class="s-link" target="_blank" rel="noopener">📦 Hastelloy X Products</a>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-header">Quick Specs</div>
+    <div class="sidebar-body">
+      <p><strong>Alloy:</strong> Hastelloy X</p>
+      <p><strong>UNS:</strong> N06002</p>
+      <p><strong>W.Nr:</strong> 2.4665</p>
+      <p><strong>Max Temp:</strong> 1200°C</p>
+      <p><strong>UTS:</strong> ≥760 MPa</p>
+      <p><strong>YS:</strong> ≥310 MPa</p>
+      <p><strong>Standard:</strong> ASTM B564</p>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-header">Table of Contents</div>
+    <div class="sidebar-body">
+      <a href="#" class="toc-link">Overview</a>
+      <a href="#" class="toc-link">Chemical Composition</a>
+      <a href="#" class="toc-link">Mechanical Properties</a>
+      <a href="#" class="toc-link toc-sub">↳ High-Temp Data</a>
+      <a href="#" class="toc-link">Industrial Applications</a>
+      <a href="#" class="toc-link">Forging Specifications</a>
+      <a href="#" class="toc-link">Alloy Comparison</a>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-header">Other Alloys</div>
+    <div class="sidebar-body">
+      <a href="https://www.jnmtforgedparts.com/" class="s-link">Inconel 625 Forgings</a>
+      <a href="https://www.jnmtforgedparts.com/" class="s-link">Inconel 718 Forgings</a>
+      <a href="https://www.jnmtforgedparts.com/" class="s-link">Hastelloy C-276 Forgings</a>
+      <a href="https://www.jnmtforgedparts.com/17-4PH-stainless-steel-forgings-uns-s17400-aisi-630.html" class="s-link">17-4PH Forgings</a>
+    </div>
+  </div>
+</aside>
+</div>
+
+<footer>
+  <p>Published by <a href="https://www.jnmtforgedparts.com/" target="_blank" rel="noopener">Jiangsu Liangyi Co Limited</a> · Professional Open Die Forgings Factory · <a href="https://github.com/jiangsuliangyi/Hastelloy-X-Forgings">GitHub Repository</a> · © 2025</p>
+</footer>
+
+</body>
+</html>
